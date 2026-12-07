@@ -1,0 +1,11 @@
+feature,importance
+num__support_calls_90d,0.19612241003586522
+num__recency_days,0.09064598085253882
+num__tenure_months,0.08184598227173234
+num__n_success_6m,0.07859055738299943
+num__hd_hours_per_week,0.06680165501038611
+num__hours_watched_per_week,0.06647659274414025
+num__sports_hours_per_week,0.060508935482057186
+num__age,0.04859840421322233
+num__n_failed_6m,0.045713979731572936
+cat__auto_renew_No,0.0420793006996493

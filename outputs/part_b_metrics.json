@@ -1,0 +1,46 @@
+{
+  "models": {
+    "logistic": {
+      "best_params": {
+        "model__C": 100
+      },
+      "cv_f1": 0.5073073164050608,
+      "cv_std": 0.03516537029933597,
+      "threshold": 0.2,
+      "validation_cost": 56400,
+      "test_confusion": [
+        275,
+        102,
+        17,
+        86
+      ],
+      "test_precision": 0.4574468085106383,
+      "test_recall": 0.8349514563106796,
+      "test_f1": 0.5910652920962199,
+      "test_cost": 51000
+    },
+    "forest": {
+      "best_params": {
+        "model__max_depth": 8,
+        "model__max_features": 5,
+        "model__n_estimators": 100
+      },
+      "cv_f1": 0.43854471624586566,
+      "cv_std": 0.06136482318502486,
+      "threshold": 0.3,
+      "validation_cost": 53100,
+      "test_confusion": [
+        310,
+        67,
+        29,
+        74
+      ],
+      "test_precision": 0.524822695035461,
+      "test_recall": 0.7184466019417476,
+      "test_f1": 0.6065573770491803,
+      "test_cost": 54900
+    }
+  },
+  "selected": "forest",
+  "threshold": 0.3
+}
